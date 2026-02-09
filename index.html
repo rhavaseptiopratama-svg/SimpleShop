@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SimpleShop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>SimpleShop</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Produk</a></li>
+          <li><a href="#cart">Keranjang</a></li>
+          <li><a href="#contact">Kontak</a></li>
+          <li><a href="#" id="admin-login-btn">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Selamat Datang di SimpleShop</h2>
+      <p>Toko online sederhana dengan pengalaman belanja modern.</p>
+      <a href="#products" class="btn">Belanja Sekarang</a>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2>Produk Kami</h2>
+      <div class="product-grid" id="product-list">
+        <!-- Produk akan dimuat via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Keranjang -->
+  <section id="cart" class="cart">
+    <div class="container">
+      <h2>Keranjang Belanja</h2>
+      <div id="cart-items">
+        <p>Keranjang Anda kosong.</p>
+      </div>
+      <div class="cart-total">
+        <strong>Total: Rp<span id="total-price">0</span></strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Kontak Kami</h2>
+      <p>Email: info@simpleshop.com | Telepon: (021) 1234-5678</p>
+    </div>
+  </section>
+
+  <!-- Modal Login Admin -->
+  <div id="admin-modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Login Admin</h3>
+      <form id="admin-login-form">
+        <input type="password" id="admin-password" placeholder="Masukkan password" required />
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
